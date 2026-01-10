@@ -176,7 +176,7 @@ function guessCategory(rawCategoryName) {
     
     let targetGender = "Open";
     
-    if (catName.includes("GIRL") || catName.includes("WOMEN") || catName.includes("LADIES")) {
+    if (catName.includes("GIRL") || catName.includes("WOMEN") || catName.includes("LADIES") || catName.includes("FEMALE")) {
         targetGender = "Female";
     }
 
